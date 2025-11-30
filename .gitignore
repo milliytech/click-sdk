@@ -1,0 +1,8 @@
+click_sdk.egg-info/
+venv/
+dist/
+*.pyc
+__pycache__/
+test.py
+.idea/
+*.db
